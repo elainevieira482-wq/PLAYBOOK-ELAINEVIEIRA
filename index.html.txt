@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playbook: Planejamento Criativo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --gold-primary: #D4AF37;
+            --gold-light: #F9E29D;
+            --deep-black: #0A0A0A;
+            --soft-black: #1A1A1A;
+        }
+
+        body {
+            background-color: var(--deep-black);
+            color: #FFFFFF;
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .gold-text {
+            background: linear-gradient(to right, #BF953F, #FCF6BA, #B38728, #FBF5B7, #AA771C);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-border {
+            border-image: linear-gradient(to right, #BF953F, #FCF6BA, #AA771C) 1;
+        }
+
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #BF953F, transparent);
+            margin: 4rem 0;
+            opacity: 0.5;
+        }
+
+        .card {
+            background: var(--soft-black);
+            border: 1px solid rgba(191, 149, 63, 0.2);
+            padding: 2.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: rgba(191, 149, 63, 0.6);
+            transform: translateY(-5px);
+        }
+
+        .diamond-list li {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .diamond-list li::before {
+            content: "◆";
+            position: absolute;
+            left: 0;
+            color: var(--gold-primary);
+            font-size: 0.8rem;
+            top: 0.2rem;
+        }
+
+        .hero-bg {
+            background: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%);
+        }
+
+        .ornament {
+            font-size: 1.5rem;
+            letter-spacing: 0.5rem;
+            margin: 2rem 0;
+            color: var(--gold-primary);
+            text-align: center;
+        }
+
+        .cta-button {
+            background: linear-gradient(to right, #BF953F, #AA771C);
+            color: black;
+            font-weight: 700;
+            padding: 1.2rem 2.5rem;
+            border-radius: 2px;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            transition: all 0.3s ease;
+            display: inline-block;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(212, 175, 55, 0.2);
+            filter: brightness(1.1);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Header / Hero -->
+    <header class="min-h-screen flex flex-col justify-center items-center text-center px-6 hero-bg">
+        <div class="mb-8">
+            <span class="text-xs uppercase tracking-[0.5em] text-gray-400">Masterclass Digital</span>
+            <div class="w-12 h-px bg-gold-primary mx-auto mt-4" style="background: var(--gold-primary)"></div>
+        </div>
+        
+        <h1 class="text-4xl md:text-7xl font-bold mb-6 gold-text leading-tight">
+            PLANEJAMENTO<br>CRIATIVO
+        </h1>
+        
+        <p class="text-lg md:text-xl font-light tracking-widest text-gray-300 max-w-2xl">
+            O básico para parar de postar no escuro
+        </p>
+
+        <div class="mt-16 animate-bounce">
+            <a href="#introducao" class="text-gold-primary opacity-60">
+                <svg class="w-8 h-8 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 py-20">
+
+        <!-- INTRODUÇÃO -->
+        <section id="introducao" class="mb-32 text-center md:text-left">
+            <div class="ornament">⸻</div>
+            <h2 class="text-2xl font-semibold mb-10 tracking-widest text-gray-100 italic">INTRODUÇÃO</h2>
+            <div class="space-y-6 text-lg text-gray-400 font-light leading-relaxed">
+                <p>Se você sente que cria conteúdo, posta…</p>
+                <p>mas não enxerga clareza, crescimento ou resultado, o problema não é falta de constância.</p>
+                <p class="text-gray-100 font-medium">É falta de planejamento criativo.</p>
+                <p>Este playbook não é sobre postar mais. <span class="text-white">É sobre postar com intenção.</span></p>
+                <p class="gold-text font-semibold uppercase tracking-widest pt-4">Leitura rápida. Aplicação imediata.</p>
+            </div>
+            <div class="section-divider"></div>
+        </section>
+
+        <!-- 1. A VERDADE -->
+        <section class="mb-32">
+            <div class="flex items-center gap-6 mb-10">
+                <span class="text-5xl font-bold gold-text opacity-50">01</span>
+                <h2 class="text-2xl font-bold uppercase tracking-widest">A verdade que ninguém diz</h2>
+            </div>
+            <div class="card rounded-sm">
+                <p class="text-xl mb-6 font-medium leading-snug">Postar sem planejamento não é estratégia. <br><span class="text-gold-primary">É esforço desperdiçado.</span></p>
+                <p class="text-gray-400 mb-8 font-light">Criar conteúdo sem saber o que ele precisa construir:</p>
+                <ul class="diamond-list text-gray-300">
+                    <li>Confunde o público</li>
+                    <li>Enfraquece seu posicionamento</li>
+                    <li>Atrasa qualquer possibilidade de venda</li>
+                </ul>
+                <div class="mt-8 pt-8 border-t border-gray-800 italic text-center">
+                    "O algoritmo não é o vilão. <span class="text-white">A ausência de direção é.</span>"
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. O ERRO -->
+        <section class="mb-32">
+            <div class="flex items-center gap-6 mb-10">
+                <span class="text-5xl font-bold gold-text opacity-50">02</span>
+                <h2 class="text-2xl font-bold uppercase tracking-widest">O erro nº1 de quem cria</h2>
+            </div>
+            <div class="space-y-8 text-gray-300 text-lg leading-relaxed">
+                <p>O maior erro não é errar no formato. <span class="text-gold-primary font-semibold">É criar conteúdo sem função.</span></p>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="p-6 bg-[#111] border-l-2 border-gold-primary">
+                        <p class="text-sm font-light text-gray-400 mb-2">Conexão</p>
+                        <p class="font-medium italic">Seu conteúdo não se conecta</p>
+                    </div>
+                    <div class="p-6 bg-[#111] border-l-2 border-gold-primary">
+                        <p class="text-sm font-light text-gray-400 mb-2">Mensagem</p>
+                        <p class="font-medium italic">Sua mensagem se perde</p>
+                    </div>
+                    <div class="p-6 bg-[#111] border-l-2 border-gold-primary">
+                        <p class="text-sm font-light text-gray-400 mb-2">Evolução</p>
+                        <p class="font-medium italic">Seu perfil não evolui</p>
+                    </div>
+                </div>
+            </div>
+            <div class="section-divider"></div>
+        </section>
+
+        <!-- 3. O QUE É -->
+        <section class="mb-32">
+            <div class="flex items-center gap-6 mb-10">
+                <span class="text-5xl font-bold gold-text opacity-50">03</span>
+                <h2 class="text-2xl font-bold uppercase tracking-widest">O que é planejamento</h2>
+            </div>
+            <div class="card bg-transparent border-gold-primary border-opacity-30">
+                <p class="text-2xl gold-text font-semibold mb-8 text-center">Planejamento criativo é decisão.</p>
+                <div class="space-y-6 max-w-md mx-auto">
+                    <div class="flex items-center gap-4">
+                        <div class="w-2 h-2 rounded-full bg-gold-primary"></div>
+                        <p class="font-light">O que você quer construir</p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-2 h-2 rounded-full bg-gold-primary"></div>
+                        <p class="font-light">Como quer ser percebida</p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-2 h-2 rounded-full bg-gold-primary"></div>
+                        <p class="font-light">Para quem está falando</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. TIPOS -->
+        <section class="mb-32">
+            <div class="flex items-center gap-6 mb-10">
+                <span class="text-5xl font-bold gold-text opacity-50">04</span>
+                <h2 class="text-2xl font-bold uppercase tracking-widest">Os 3 tipos de conteúdo</h2>
+            </div>
+            <div class="grid gap-8">
+                <div class="p-8 border border-gray-800">
+                    <span class="text-gold-primary text-xl font-bold block mb-2">1️⃣ Percepção</span>
+                    <p class="text-gray-400 font-light">Constrói sua imagem.</p>
+                </div>
+                <div class="p-8 border border-gray-800">
+                    <span class="text-gold-primary text-xl font-bold block mb-2">2️⃣ Autoridade</span>
+                    <p class="text-gray-400 font-light">Gera confiança.</p>
+                </div>
+                <div class="p-8 border border-gray-800">
+                    <span class="text-gold-primary text-xl font-bold block mb-2">3️⃣ Direção</span>
+                    <p class="text-gray-400 font-light">Indica o próximo passo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. EXERCÍCIO -->
+        <section class="mb-32">
+            <div class="card bg-white bg-opacity-[0.02] border-none relative overflow-hidden">
+                <h2 class="text-3xl gold-text font-bold mb-10">Exercício Prático</h2>
+                <div class="space-y-6">
+                    <p class="text-lg border-b border-gray-800 pb-2">1. O que esse post precisa construir?</p>
+                    <p class="text-lg border-b border-gray-800 pb-2">2. Para quem exatamente estou falando?</p>
+                    <p class="text-lg border-b border-gray-800 pb-2">3. Isso aproxima ou afasta uma venda?</p>
+                    <p class="text-lg border-b border-gray-800 pb-2">4. O que a pessoa deve pensar depois?</p>
+                    <p class="text-lg border-b border-gray-800 pb-2">5. Isso conversa com meu perfil?</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOVA SEÇÃO: CHAMADA PARA AÇÃO -->
+        <section id="proximo-nivel" class="mb-32 text-center py-20 border-y border-gray-900 bg-gradient-to-b from-transparent via-[#0f0f0f] to-transparent">
+            <h2 class="text-3xl font-bold gold-text mb-6">QUER DAR O PRÓXIMO PASSO?</h2>
+            <p class="text-gray-400 max-w-xl mx-auto mb-10 font-light">
+                Se você deseja uma análise estratégica personalizada para o seu posicionamento, clique no botão abaixo para agendar sua consultoria.
+            </p>
+            
+            <!-- COLOQUE SEU LINK AQUI NO 'href' -->
+            <a href="https://wa.me/SEUNUMERO" target="_blank" class="cta-button">
+                Quero Minha Estratégia
+            </a>
+            
+            <p class="mt-8 text-xs text-gray-600 tracking-[0.3em] uppercase">Vagas Limitadas por Mês</p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-20 bg-[#050505] text-center px-6">
+        <div class="mb-8 flex justify-center gap-4 text-gold-primary">
+            <span>💎</span>
+            <span class="uppercase tracking-[0.8em] font-light text-xs">Fim do Playbook</span>
+            <span>💎</span>
+        </div>
+        <p class="text-3xl md:text-4xl font-bold mb-4 gold-text">Poste com intenção.</p>
+        <div class="mt-20 text-[10px] text-gray-600 uppercase tracking-[0.3em]">
+            &copy; 2024 Planejamento Criativo
+        </div>
+    </footer>
+
+    <script>
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
